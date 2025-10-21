@@ -9,6 +9,9 @@ flask-cors = "*"
 python-dotenv = "*"
 bcrypt = "*"
 flask-jwt-extended = "*"
+sqlalchemy = "*"
+flask-migrate = "*"
+psycopg2 = "*"
 
 [dev-packages]
 
